@@ -2,12 +2,12 @@
  # Bike store Variant Configurator
 
 ### Architecture: Single Page Application
-Angular				ASP.NET Web API
+Angular			                	ASP.NET Web API
 
 тут SPA
 
 ### Application architecture was designed according to SOLID/GRASP.
-Storage: MSSQL
+### Storage: MSSQL
 
 тут Db
 
